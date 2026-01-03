@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Habit Tracker</h1>
+            <p>Build better habits, one day at a time</p>
+        </div>
+
+        <div class="stats-grid" id="statsGrid">
+            <div class="stat-card">
+                <h3>Total Habits</h3>
+                <div class="value" id="totalHabits">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Completed Today</h3>
+                <div class="value" id="completedToday">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total Completions</h3>
+                <div class="value" id="totalCompletions">0</div>
+            </div>
+        </div>
+
+        <div class="add-habit-section">
+            <form class="add-habit-form" id="addHabitForm">
+                <input 
+                    type="text" 
+                    id="habitInput" 
+                    placeholder="Enter a new habit..."
+                    required
+                >
+                <button type="submit" class="btn btn-primary">➕ Add Habit</button>
+            </form>
+        </div>
+
+        <div class="habits-list" id="habitsList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
